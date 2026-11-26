@@ -161,6 +161,25 @@ footer strong{color:var(--ink)}
 .stat:nth-child(3) .n{color:#6FA8FF} .stat:nth-child(4) .n{color:#fff}
 .stat .l{margin-top:8px;font-size:.86rem;color:rgba(255,255,255,.7);font-weight:600}
 
+/* Profil des élèves et couleur de l'EPS */
+.profil{display:grid;grid-template-columns:1.12fr 1fr;gap:0;margin-top:22px;border-radius:26px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.pf-a{padding:24px 26px}
+.pf-b{padding:24px 34px 24px 26px;background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.pf-b::after{content:"";position:absolute;right:-62px;bottom:-62px;width:120px;height:120px;border-radius:50%;border:20px solid rgba(255,238,5,.75);border-left-color:transparent}
+.pf-k{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+.pf-b .pf-k{color:var(--yellow)}
+.pf-row{display:flex;align-items:baseline;gap:12px;padding:7px 0;font-size:.95rem;color:var(--text);line-height:1.4}
+.pf-row b{flex-shrink:0;width:142px;font-family:var(--fd);font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+
+.pf-m b{color:var(--blue)} 
+.pf-me b{color:#A87400} 
+.pf-s b{color:var(--ca3)} 
+.pf-b ul{list-style:none;position:relative;z-index:1}
+.pf-b li{position:relative;padding:7px 0 7px 26px;font-size:.95rem;line-height:1.4;color:rgba(255,255,255,.92)}
+.pf-b li::before{content:"";position:absolute;left:0;top:12px;width:12px;height:12px;border-radius:4px;background:var(--yellow)}
+.pf-b li:nth-child(2)::before{background:var(--pink)} .pf-b li:nth-child(3)::before{background:#6FA8FF}
+.pf-b li strong{color:#fff}
+@media (max-width:900px){.pf-b::after{display:none}.profil{grid-template-columns:1fr}.pf-row{flex-direction:column;gap:2px}.pf-row b{width:auto}}
 .duo{display:grid;grid-template-columns:1.25fr 1fr;gap:18px}
 .agenda{padding:24px}
 .ag-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
@@ -532,6 +551,16 @@ td:empty::after{content:"—";color:var(--lilac);font-weight:700}
     </div>
   </div>
 
+  <div class="profil">
+    <div class="pf-a"><div class="pf-k">Nos élèves · tendance majoritaire</div>
+      <div class="pf-row pf-m"><b>Moteur</b><span>Un niveau de performance très satisfaisant&nbsp;: des élèves sportifs et engagés, sans être tous compétiteurs.</span></div>
+      <div class="pf-row pf-me"><b>Méthodologique</b><span>S'organiser, s'entraîner et analyser sa pratique reste à consolider.</span></div>
+      <div class="pf-row pf-s"><b>Social</b><span>Des élèves ambitieux et attentifs au résultat. Les groupes se forment spontanément entre filles et garçons, entre francophones et roumanophones&nbsp;: un point de vigilance.</span></div></div>
+    <div class="pf-b"><div class="pf-k">La couleur de notre EPS</div><ul>
+      <li>Des situations où <strong>l'on gagne ensemble</strong>&nbsp;: l'interdépendance des résultats donne un intérêt à coopérer.</li>
+      <li>Des groupes <strong>mixtes, filles-garçons et langues mêlées</strong>, pour progresser ensemble en français et dans les activités physiques, sportives et artistiques.</li>
+      <li>Une EPS <strong>équilibrée</strong>, colorée par l'option sport nature (CA2) et par le goût de nos élèves pour les activités physiques artistiques (CA3)&nbsp;; <strong>ouverte au multiculturalisme</strong>, avec des pratiques originales qui favorisent le vivre-ensemble.</li></ul></div>
+  </div>
   <div class="sec"><h2>Les prochains <span>rendez-vous</span></h2></div>
   <div class="duo">
     <div class="card agenda">
